@@ -1,1 +1,1 @@
-const BASE_URL = "https://ecomm-spring-1ght.onrender.com/";
+const BASE_URL = "https://ecomm-spring-1ght.onrender.com";
