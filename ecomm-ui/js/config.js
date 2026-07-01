@@ -1,1 +1,1 @@
-const BASE_URL = "http://localhost:8080";
+const BASE_URL = "https://ecomm-spring-1ght.onrender.com/";
